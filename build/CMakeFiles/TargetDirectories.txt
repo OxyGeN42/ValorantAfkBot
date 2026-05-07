@@ -1,0 +1,3 @@
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/build/CMakeFiles/ValorantAfkBot.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/build/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,20 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "build"
+    ]
+  },
+  "ExpandedNodes": [
+    "",
+    "\\vcpkg_installed",
+    "\\vcpkg_installed\\vcpkg",
+    "\\vcpkg_installed\\vcpkg\\blds",
+    "\\vcpkg_installed\\vcpkg\\blds\\imgui",
+    "\\vcpkg_installed\\vcpkg\\blds\\imgui\\src",
+    "\\vcpkg_installed\\vcpkg\\blds\\imgui\\src\\v1.92.7-b588f89316.clean",
+    "\\vcpkg_installed\\vcpkg\\blds\\imgui\\src\\v1.92.7-b588f89316.clean\\examples",
+    "\\vcpkg_installed\\vcpkg\\blds\\imgui\\src\\v1.92.7-b588f89316.clean\\examples\\example_allegro5"
+  ],
+  "SelectedNode": "\\vcpkg_installed\\vcpkg\\blds\\imgui\\src\\v1.92.7-b588f89316.clean\\examples\\imgui_examples.sln",
+  "PreviewInSolutionExplorer": false
+}

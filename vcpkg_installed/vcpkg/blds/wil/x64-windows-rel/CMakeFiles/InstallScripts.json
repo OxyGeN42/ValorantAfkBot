@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/serit/OneDrive/Masa\u00fcst\u00fc/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/cmake_install.cmake",
+		"C:/Users/serit/OneDrive/Masa\u00fcst\u00fc/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/cmake_install.cmake",
+		"C:/Users/serit/OneDrive/Masa\u00fcst\u00fc/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/nuget/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

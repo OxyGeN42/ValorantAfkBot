@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\config.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\screen_capture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\ai_detector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\input_controller.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\movement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\aim_bot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\bot_engine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\ui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\utils.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\screen_capture.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\ai_detector.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\input_controller.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\movement.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\aim_bot.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\src\bot_engine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\serit\OneDrive\Masaüstü\ValorantAfkBot\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{BE298116-56EC-30CC-8D81-0EC46A728254}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2C99A4B9-ECD5-39F0-B010-A4E5B70DFFF1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

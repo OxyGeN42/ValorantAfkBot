@@ -1,0 +1,6 @@
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/imgui/x64-windows-rel/CMakeFiles/imgui.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/imgui/x64-windows-rel/CMakeFiles/edit_cache.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/imgui/x64-windows-rel/CMakeFiles/rebuild_cache.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/imgui/x64-windows-rel/CMakeFiles/list_install_components.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/imgui/x64-windows-rel/CMakeFiles/install.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/imgui/x64-windows-rel/CMakeFiles/install/local.dir

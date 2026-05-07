@@ -1,0 +1,7 @@
+Downloading https://github.com/Microsoft/wil/archive/v1.0.260126.7.tar.gz -> Microsoft-wil-v1.0.260126.7.tar.gz
+Successfully downloaded Microsoft-wil-v1.0.260126.7.tar.gz
+-- Extracting source C:/Users/serit/AppData/Local/vcpkg/downloads/Microsoft-wil-v1.0.260126.7.tar.gz
+-- Applying patch cpp14.patch
+-- Using source at C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/src/0.260126.7-f396d2605e.clean
+-- Configuring x64-windows
+-- Building x64-windows-rel

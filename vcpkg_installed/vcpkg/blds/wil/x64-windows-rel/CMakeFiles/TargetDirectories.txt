@@ -1,0 +1,16 @@
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/CMakeFiles/edit_cache.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/CMakeFiles/rebuild_cache.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/CMakeFiles/list_install_components.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/CMakeFiles/install.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/CMakeFiles/install/local.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/CMakeFiles/edit_cache.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/CMakeFiles/rebuild_cache.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/CMakeFiles/list_install_components.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/CMakeFiles/install.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/CMakeFiles/install/local.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/nuget/CMakeFiles/make_wil_nupkg.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/nuget/CMakeFiles/edit_cache.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/nuget/CMakeFiles/rebuild_cache.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/nuget/CMakeFiles/list_install_components.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/nuget/CMakeFiles/install.dir
+C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/wil/x64-windows-rel/packaging/nuget/CMakeFiles/install/local.dir

@@ -1,0 +1,10 @@
+-- Note: imgui only supports static library linkage. Building static library.
+Downloading https://github.com/ocornut/imgui/archive/v1.92.7.tar.gz -> ocornut-imgui-v1.92.7.tar.gz
+Successfully downloaded ocornut-imgui-v1.92.7.tar.gz
+-- Extracting source C:/Users/serit/AppData/Local/vcpkg/downloads/ocornut-imgui-v1.92.7.tar.gz
+-- Using source at C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/blds/imgui/src/v1.92.7-b588f89316.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Installing: C:/Users/serit/OneDrive/Masaüstü/ValorantAfkBot/vcpkg_installed/vcpkg/pkgs/imgui_x64-windows/share/imgui/copyright
+-- Derleme sonrası doğrulama gerçekleştiriyor
